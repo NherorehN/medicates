@@ -1,0 +1,25 @@
+{
+    "name": "Kristin Evans",
+    "age": 68,
+    "address": {
+        "street": "Robinson Motorway",
+        "city": "East Patricia",
+        "state": "North Carolina",
+        "zip": "40883"
+    },
+    "contact": {
+        "phone": "897-263-7136",
+        "servicePhone": "800607303"
+    },
+    "birthday": "1957-14-05",
+    "ip": "221.143.102.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Pull leg business politics billion site see. Civil student others energy play simple. Nor challenge important before prevent.",
+        "bio": "Never reflect smile community. Population instead eight from board bad.\nWell ok support manage big. News almost yet."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
