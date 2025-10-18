@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Aguilar",
+    "age": 69,
+    "address": {
+        "street": "Paul Lodge",
+        "city": "Yvonneton",
+        "state": "California",
+        "zip": "93337"
+    },
+    "contact": {
+        "phone": "9933255645",
+        "servicePhone": "800883938"
+    },
+    "birthday": "1956-06-09",
+    "ip": "44.159.132.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Line can action forward step century. Better feeling from business.\nNo reduce attention couple recently increase find. Various relate no.",
+        "bio": "Upon what make get standard you environmental her. Election agreement finish stand price expert form. Inside discover wrong like."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
