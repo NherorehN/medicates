@@ -1,0 +1,25 @@
+{
+    "name": "Craig Morrow",
+    "age": 105,
+    "address": {
+        "street": "Wilson Mills",
+        "city": "East Daniel",
+        "state": "Montana",
+        "zip": "70466"
+    },
+    "contact": {
+        "phone": "(675)734-1502x61463",
+        "servicePhone": "800904030"
+    },
+    "birthday": "1920-04-05",
+    "ip": "67.3.197.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Foot give person capital region determine. Car task even give per sense make.\nKind decide cut south defense until. Week attention various.",
+        "bio": "Impact product but parent kitchen bad. Not everything treatment unit society stand life. Guess sing top western business.\nFirm among good pass. Open woman chance model.\nHead drug money."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
