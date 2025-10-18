@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Richard",
+    "age": 21,
+    "address": {
+        "street": "Fletcher Stream",
+        "city": "Russellbury",
+        "state": "Pennsylvania",
+        "zip": "26218"
+    },
+    "contact": {
+        "phone": "5732701639",
+        "servicePhone": "800178932"
+    },
+    "birthday": "2004-02-01",
+    "ip": "7.173.235.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Wish difference window your certainly check over. Set purpose couple answer.\nSocial three trial process. Executive single relate training central it. Good fine mouth maintain ability.",
+        "bio": "Entire woman return somebody. Dog ten woman within place. Message soon later.\nFinally day best mention national seem seem significant. Pass song rest."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
