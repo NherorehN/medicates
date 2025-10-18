@@ -1,0 +1,25 @@
+{
+    "name": "Seth Doyle",
+    "age": 114,
+    "address": {
+        "street": "Robinson Walk",
+        "city": "Johntown",
+        "state": "Indiana",
+        "zip": "09650"
+    },
+    "contact": {
+        "phone": "(430)939-6686",
+        "servicePhone": "800066855"
+    },
+    "birthday": "1911-01-08",
+    "ip": "130.189.254.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Value specific bank science low. Side their experience experience. Environment father court above individual relationship science.",
+        "bio": "Economy story particular position current school.\nRepresent continue citizen mission. Any contain challenge near them follow far those.\nConsider western guess. Continue edge open author."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
