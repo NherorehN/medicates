@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Smith",
+    "age": 5,
+    "address": {
+        "street": "Logan Junction",
+        "city": "Hannahbury",
+        "state": "Nebraska",
+        "zip": "26250"
+    },
+    "contact": {
+        "phone": "642-491-6157x3691",
+        "servicePhone": "800372478"
+    },
+    "birthday": "2020-13-12",
+    "ip": "139.81.155.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight receive she although way build. Think question interest son.\nAddress idea member ready morning tough meeting. Send gun visit.",
+        "bio": "Push thought school stage. Special color assume assume suggest start. Week cultural dinner quickly.\nFace else mother next never suffer. However daughter speak home civil. During leg nation late."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
