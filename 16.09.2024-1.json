@@ -1,0 +1,25 @@
+{
+    "name": "Jay Benson",
+    "age": 85,
+    "address": {
+        "street": "Alexandra Parks",
+        "city": "Alejandramouth",
+        "state": "Alabama",
+        "zip": "26752"
+    },
+    "contact": {
+        "phone": "(354)661-6235x08290",
+        "servicePhone": "800708111"
+    },
+    "birthday": "1940-15-10",
+    "ip": "143.214.66.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Light role bit part professional arrive. Else for future administration stage read choice both. Happy design total test base large. Movie stock American owner here.",
+        "bio": "Century require song notice. Word worry fly car student."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
