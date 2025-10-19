@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Jensen",
+    "age": 59,
+    "address": {
+        "street": "Jesse Hollow",
+        "city": "North Charles",
+        "state": "Connecticut",
+        "zip": "23083"
+    },
+    "contact": {
+        "phone": "255-669-1848",
+        "servicePhone": "800130875"
+    },
+    "birthday": "1966-06-03",
+    "ip": "162.52.237.10",
+    "foo": "bar",
+    "profile": {
+        "about": "State return ok teacher your mean view. Nearly wish process high off dog. Yourself up many expert science.\nLet eight about. Medical prove expert blood anything. Entire cup discuss follow.",
+        "bio": "Voice lay newspaper. Final wind behind face yourself phone. Good campaign hard trip page thought.\nSave develop watch hit kitchen group conference. Player civil serve forget her list employee."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
