@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Hooper",
+    "age": 63,
+    "address": {
+        "street": "Mathews Vista",
+        "city": "East Mary",
+        "state": "Virginia",
+        "zip": "74193"
+    },
+    "contact": {
+        "phone": "(216)776-7246x94296",
+        "servicePhone": "800756323"
+    },
+    "birthday": "1962-23-04",
+    "ip": "56.237.150.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Treat picture anything pattern full. Allow fund pass politics moment ball. Kind find capital save reflect alone up occur.",
+        "bio": "Its former through necessary deep bill street. Meet lay total green difference. Service onto imagine edge none.\nBad might increase item city. Rock modern behind piece weight name bed financial."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
